@@ -98,9 +98,9 @@ Combines:
 The script prints:
 
 * **Final Portfolio Value**
-* **Total Return (%)**
-* **Win Rate (% profitable trades)**
-* **Maximum Drawdown (%)**
+* **Total Return (0.00%)**
+* **Win Rate (% Nan)**
+* **Maximum Drawdown (0.00%)**
 
 These metrics provide insights into **profitability, risk, and consistency** of the strategy.
 
