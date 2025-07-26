@@ -170,7 +170,4 @@ Click **Download** above this preview to save it as `README.md` for your reposit
 
 ---
 
-```
-
-Let me know if you want your upcoming strategy notebooks, optimization scripts, or Kaggle-ready summaries formatted next today.
 
